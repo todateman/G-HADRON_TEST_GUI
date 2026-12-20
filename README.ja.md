@@ -6,6 +6,10 @@ Ethernet で PC に直結した Gremsy G-HADRON(HADRON 640R 搭載ジンバル)�
 
 映像と状態の表示、ジンバルの操作、静止画の撮影、録画、設定の変更ができます。macOS、Ubuntu、Windows に対応しています。GUI の表示は英語です。
 
+![G-HADRON Test GUI の画面。左に映像と状態、右にジンバルとカメラの操作](docs/screenshot.png)
+
+*模擬 G-HADRON に接続した画面です。映像はテストパターンです。*
+
 > 非公式のツールであり、Gremsy 社とは関係ありません。
 
 ## 安全上の注意

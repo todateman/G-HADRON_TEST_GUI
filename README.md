@@ -6,6 +6,10 @@ A desktop tool for checking a Gremsy G-HADRON (gimbal with a HADRON 640R camera)
 
 It shows live video and device status, and lets you move the gimbal, take photos, record video and change device settings. It runs on macOS, Ubuntu and Windows.
 
+![G-HADRON Test GUI: video and status on the left, gimbal and camera controls on the right](docs/screenshot.png)
+
+*Screenshot taken with the simulated G-HADRON. The video is a test pattern.*
+
 > This is an unofficial tool and is not affiliated with Gremsy.
 
 ## Safety
