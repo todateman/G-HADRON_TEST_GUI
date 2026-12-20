@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments (one per OS, created by the run scripts)
+.venv/
+.venv-*/
+
+# Device backups: settings, parameters and captured media from a real unit
+backup/
+*.payload
+
+# Local environment files
+.env
+.env.*
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

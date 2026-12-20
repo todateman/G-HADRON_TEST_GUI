@@ -1,0 +1,25 @@
+[project]
+name = "ghadron-gui"
+version = "0.1.0"
+description = "Test GUI for the Gremsy G-HADRON over Ethernet"
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "PySide6-Essentials>=6.7",
+    "pymavlink>=2.4.41",
+    "av>=13",
+    "numpy>=2.4.6",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
