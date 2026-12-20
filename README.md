@@ -64,6 +64,12 @@ The Ethernet adapter connected to the G-HADRON needs a static IP address in 192.
 
 Run only one instance at a time. If two clients connect, telemetry and replies go missing.
 
+### If the EO video flashes white
+
+On the tested unit, the EO video sometimes brightened for an instant, several times a second. The cause is the auto exposure on the G-HADRON, not this GUI's display or the connection. Setting *Settings* → *EO camera* → *Exposure Lock* to On stops it.
+
+While the lock is on, exposure does not follow changes in light. If the picture is too bright or too dark, turn the lock off, wait for the brightness to settle, then turn it back on.
+
 ## Tested with
 
 | Item | Status |
